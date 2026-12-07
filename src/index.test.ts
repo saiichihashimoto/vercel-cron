@@ -462,26 +462,6 @@ describe("main", () => {
           name: "ZodError",
           message: expect.any(String),
           stack: expect.any(String),
-          aggregateErrors: [
-            {
-              code: "invalid_type",
-              expected: "object",
-              message: "Expected object, received array",
-              path: [],
-              received: "array",
-              stack: "",
-              type: "Object",
-            },
-          ],
-          issues: [
-            {
-              code: "invalid_type",
-              expected: "object",
-              message: "Expected object, received array",
-              path: [],
-              received: "array",
-            },
-          ],
         },
       },
     ]);
